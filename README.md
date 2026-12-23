@@ -6,3 +6,4 @@ Rechtstexte zu den Spielen von PJ Interactive, veröffentlicht über GitHub Page
 - Elevaboo: `elevaboo/datenschutz.html`, `elevaboo/impressum.html` (die alte Adresse `monster-elevator/` leitet dorthin weiter)
 - Merry-Go-Round Trip (Rummel auf Reisen): `merry-go-round-trip/datenschutz.html`, `merry-go-round-trip/impressum.html`
 - Wickenberry: `wickenberry/datenschutz.html`, `wickenberry/impressum.html`
+- Keep the Soup (Zimmerburg): `keep-the-soup/datenschutz.html`, `keep-the-soup/impressum.html`
