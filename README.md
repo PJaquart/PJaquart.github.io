@@ -9,3 +9,4 @@ Rechtstexte zu den Spielen von PJ Interactive, veröffentlicht über GitHub Page
 - Keep the Soup (Zimmerburg): `keep-the-soup/datenschutz.html`, `keep-the-soup/impressum.html`
 - Haunt in One: `haunt-in-one/datenschutz.html`, `haunt-in-one/impressum.html`
 - Snipitaire: `snipitaire/datenschutz.html`, `snipitaire/impressum.html`
+- Nana Overboard: `nana-overboard/datenschutz.html`, `nana-overboard/impressum.html`
