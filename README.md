@@ -7,6 +7,7 @@ Rechtstexte zu den Spielen von PJ Interactive, veröffentlicht über GitHub Page
 - Merry-Go-Round Trip (Rummel auf Reisen): `merry-go-round-trip/datenschutz.html`, `merry-go-round-trip/impressum.html`
 - Wickenberry: `wickenberry/datenschutz.html`, `wickenberry/impressum.html`
 - Keep the Soup (Zimmerburg): `keep-the-soup/datenschutz.html`, `keep-the-soup/impressum.html`
+- Orcs Love Soup: `orcs-love-soup/datenschutz.html`, `orcs-love-soup/impressum.html`
 - Haunt in One: `haunt-in-one/datenschutz.html`, `haunt-in-one/impressum.html`
 - Snipitaire: `snipitaire/datenschutz.html`, `snipitaire/impressum.html`
 - Nana Overboard: `nana-overboard/datenschutz.html`, `nana-overboard/impressum.html`
