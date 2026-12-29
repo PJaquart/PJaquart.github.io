@@ -10,3 +10,4 @@ Rechtstexte zu den Spielen von PJ Interactive, veröffentlicht über GitHub Page
 - Haunt in One: `haunt-in-one/datenschutz.html`, `haunt-in-one/impressum.html`
 - Snipitaire: `snipitaire/datenschutz.html`, `snipitaire/impressum.html`
 - Nana Overboard: `nana-overboard/datenschutz.html`, `nana-overboard/impressum.html`
+- Nightlight Castle: `nightlight-castle/datenschutz.html`, `nightlight-castle/impressum.html`
