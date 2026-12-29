@@ -12,3 +12,4 @@ Rechtstexte zu den Spielen von PJ Interactive, veröffentlicht über GitHub Page
 - Nana Overboard: `nana-overboard/datenschutz.html`, `nana-overboard/impressum.html`
 - Nightlight Castle: `nightlight-castle/datenschutz.html`, `nightlight-castle/impressum.html`
 - Rumbleback (Rumpelrücken): `rumbleback/datenschutz.html`, `rumbleback/impressum.html`
+- Big Little Island: `big-little-island/datenschutz.html`, `big-little-island/impressum.html`
